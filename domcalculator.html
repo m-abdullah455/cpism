@@ -1,0 +1,108 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="">ENTER YOUR FIRST NUMBER</label>:
+    <input type="number" id="firstnum"><br><br>
+    <label for="">ENTER YOUR SECOND NUMBER</label>:
+    <input type="number" id="secondnum"><br><br>
+    <button onclick="sum()" > +</button>
+    <button onclick="sub()" >-</button>
+    <button onclick="mul()" >*</button>
+    <button onclick="div()" >/</button>
+    <p id="result" ></p>
+<script>
+function sum(){
+    let num1= Number(document.getElementById("firstnum").value)
+    let num2= Number(document.getElementById("secondnum").value)
+    let res= num1+num2;
+    document.getElementById("result").innerHTML=res
+}
+function sub(){
+    let num1= Number(document.getElementById("firstnum").value)
+    let num2= Number(document.getElementById("secondnum").value)
+    let res= num1-num2;
+    document.getElementById("result").innerHTML=res
+}function mul(){
+    let num1= Number(document.getElementById("firstnum").value)
+    let num2= Number(document.getElementById("secondnum").value)
+    let res= num1*num2;
+    document.getElementById("result").innerHTML=res
+}function div(){
+    let num1= Number(document.getElementById("firstnum").value)
+    let num2= Number(document.getElementById("secondnum").value)
+    let res= num1/num2;
+    document.getElementById("result").innerHTML=res
+}
+
+
+</script>
+    
+</body>
+</html> -->
+
+<!-- <input type="number" id="firstnum">
+<input type="number" id="secondnum">
+
+<button onclick="calc('+')">+</button>
+<button onclick="calc('-')">-</button>
+<button onclick="calc('*')">*</button>
+<button onclick="calc('/')">/</button>
+
+<p id="result"></p>
+
+<script>
+
+ 
+
+function calc(op) {
+    let num1 = Number(document.getElementById("firstnum").value);
+    let num2 = Number(document.getElementById("secondnum").value);
+    let res;
+
+    if (op == '+') res = num1 + num2;
+    else if (op == '-') res = num1 - num2;
+    else if (op == '*') res = num1 * num2;
+    else if (op == '/') res = num1 / num2;
+
+    document.getElementById("result").innerHTML = res;
+}
+</script> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <label for="">ENTER YOUR FIRST NUMBER</label>:
+    <input type="number" id="firstnum"><br><br>
+    <label for="">ENTER YOUR SECOND NUMBER</label>:
+    <input type="number" id="secondnum"><br><br>
+    <button onclick="calc('+')" > +</button>
+    <button onclick="calc('-')"  >-</button>
+    <button onclick="calc('*')"  >*</button>
+    <button onclick="calc('/')"  >/</button>
+    <p id="result" ></p>
+
+    <script>
+        function calc(op){
+            let num1=Number(document.getElementById("firstnum").value)
+            let num2=Number(document.getElementById("secondnum").value)
+            let res;
+            if(op == "+")res= num1+num2;
+            else if(op == "-")res= num1-num2;
+            else if(op == "*")res= num1*num2;
+            else if(op == "/")res= num1/num2;
+            document.getElementById("result").innerHTML=res
+        }
+    </script>
+
+    
+</body>
+</html>

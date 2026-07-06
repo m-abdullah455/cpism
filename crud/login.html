@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>login page</h1>
+    <label for="">EMAIL: </label>
+    <input type="email" id="uemail" placeholder="enter your email"><br><br>
+    <label for="">PASSWORD: </label>
+    <input type="password" id="upassword" placeholder="enter your password"><br><br>
+ <button onclick="login()" >LOGIN</button>
+
+ <script>
+    function login(){
+        
+        let useremail= document.getElementById("uemail").value
+        let userpassword= document.getElementById("upassword").value
+
+        let savedemail=localStorage.getItem("email")
+        let savedpassword=localStorage.getItem("password")
+
+        if(useremail === savedemail && userpassword === savedpassword){
+            alert("congratulation login successfully🎉 click on OK to redirecting to main page↗️")
+            window.location.href="main.html"
+        }else{
+            alert("oops 😒 your email or password is incorrect ❌")
+        }
+    
+    }
+ </script>
+</body>
+</html>

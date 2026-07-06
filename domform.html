@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <label for="">username</label>:
+  <input type="text" id="username" placeholder="enter your name"><br><br>
+  <label for="">age</label>:
+  <input type="number" id="age" ><br><br>
+  <label for="">email</label>:
+  <input type="email" id="email" placeholder="enter your email"><br><br>
+  <button onclick="show()" >REGISTER  </button>
+  <h2  >output here</h2>
+  <p id="result" ></p>
+
+<script>
+    function show(){
+        let uname=document.getElementById("username").value
+        let uage=document.getElementById("age").value
+        let uemail=document.getElementById("email").value
+        let res=document.getElementById("result")
+        res.innerHTML=`
+        NAME:<b>${uname}</b><br>
+        AGE:<b>${uage}</b><br>
+        EMAIL:<b>${uemail}</b> `
+    }
+</script>
+
+</body>
+</html>
+
+

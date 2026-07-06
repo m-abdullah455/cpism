@@ -1,0 +1,22 @@
+<input type="text" id="name" placeholder="Enter Name">
+
+<button onclick="saveData()">Save</button>
+<button onclick="getData()">Get Data</button>
+
+<h2 id="result"></h2>
+
+<script>
+function saveData() {
+    let name = document.getElementById("name").value;
+
+    localStorage.setItem("username", name);
+
+    alert("Data Saved");
+}
+
+function getData() {
+    let data = localStorage.getItem("username");
+
+    document.getElementById("result").innerHTML = data;
+}
+</script>

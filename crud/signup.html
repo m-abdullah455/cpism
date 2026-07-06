@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+<style>
+    /* Clean layout reset and centering */
+    body {
+        background-color: lightgoldenrodyellow;
+        font-family: Arial, sans-serif;
+     
+    }
+
+    /* Simple form card container */
+    div {
+        background-color: lightyellow;
+        border: 1px solid black;
+        border-radius: 10px;
+        margin: 150px auto;
+        padding: 30px;
+        width: 320px;
+    }
+
+  
+
+    /* Making inputs fill the container box properly */
+    label {
+        font-weight: bold;
+        font-size: 0.9rem;
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    input {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 15px;
+        border-radius: 4px;
+        border: 1px solid black;
+        box-sizing: border-box; /* Ensures padding doesn't affect width */
+    }
+
+    /* Clean basic button styling */
+    button {
+        width: 100%;
+        padding: 10px;
+        background-color: #28a745; /* Clean Green */
+        color: white;
+        border: none;
+        border-radius: 4px;
+        font-weight: bold;
+        cursor: pointer;
+        font-size: 1rem;
+    }
+
+    button:hover {
+        background-color: #218838; /* Slightly darker green on hover */
+    }
+</style>
+<body>
+
+    <div>
+        <h1 style="text-align: center;">REGISTRATION</h1>
+        
+        <label for="uname">USERNAME:</label>
+        <input type="text" id="uname" placeholder="enter your name">
+        
+        <label for="uemail">EMAIL:</label>
+        <input type="email" id="uemail" placeholder="enter your email">
+        
+        <label for="upassword">PASSWORD:</label>
+        <input type="password" id="upassword" placeholder="enter your password">
+        
+        <button onclick="register()">REGISTER</button>
+    </div>
+
+    <script>
+        function register(){
+            let username = document.getElementById("uname").value;
+            let useremail = document.getElementById("uemail").value;
+            let userpassword = document.getElementById("upassword").value;
+        
+            if(username === "" || useremail === "" || userpassword === ""){
+                alert("please fill all required fields 😒");
+                return;
+            }
+            
+            localStorage.setItem("name", username);
+            localStorage.setItem("email", useremail);
+            localStorage.setItem("password", userpassword);
+
+            alert("data saved in database successfully ✅");
+            alert("signup successfully 🎉");
+
+            window.location.href = "login.html";
+        }
+    </script>
+
+</body>
+</html>
